@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "talismanswap",
+  "version": "${version}",
+  "name": "Talisman Swap",
+  "description": "Свап талисманов и сфер в левой руке одной клавишей",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.talismanswap.TalismanSwapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
